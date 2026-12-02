@@ -1,0 +1,1341 @@
+{
+  "guests": [
+    {
+      "id": "g01",
+      "name": "Mara Ellison",
+      "manner": "Laughs before the punchline",
+      "monogram": "M",
+      "seal": "candy"
+    },
+    {
+      "id": "g02",
+      "name": "Owen Blake",
+      "manner": "Carves the cake with a ruler",
+      "monogram": "O",
+      "seal": "gold"
+    },
+    {
+      "id": "g03",
+      "name": "Edith Shaw",
+      "manner": "Remembers every toast since 1998",
+      "monogram": "E",
+      "seal": "frost"
+    },
+    {
+      "id": "g04",
+      "name": "Felix Ward",
+      "manner": "Brings sparklers in his coat",
+      "monogram": "F",
+      "seal": "grape"
+    },
+    {
+      "id": "g05",
+      "name": "Nora Pike",
+      "manner": "Hums carols between courses",
+      "monogram": "N",
+      "seal": "spruce"
+    },
+    {
+      "id": "g06",
+      "name": "Julian Hart",
+      "manner": "Argues about the best tangerine",
+      "monogram": "J",
+      "seal": "gold"
+    },
+    {
+      "id": "g07",
+      "name": "Celia Moon",
+      "manner": "Wraps leftovers like gifts",
+      "monogram": "C",
+      "seal": "candy"
+    },
+    {
+      "id": "g08",
+      "name": "Arthur Bell",
+      "manner": "Times the speeches on his watch",
+      "monogram": "A",
+      "seal": "frost"
+    },
+    {
+      "id": "g09",
+      "name": "Irene Cole",
+      "manner": "Knows where every coat went",
+      "monogram": "I",
+      "seal": "spruce"
+    },
+    {
+      "id": "g10",
+      "name": "Simon Drake",
+      "manner": "Pulls crackers a little too hard",
+      "monogram": "S",
+      "seal": "grape"
+    },
+    {
+      "id": "g11",
+      "name": "Lila Voss",
+      "manner": "Photographs the table before anyone eats",
+      "monogram": "L",
+      "seal": "candy"
+    },
+    {
+      "id": "g12",
+      "name": "Hugo March",
+      "manner": "Counts down to midnight twice",
+      "monogram": "H",
+      "seal": "gold"
+    }
+  ],
+  "books": [
+    {
+      "id": "candles",
+      "title": "First Candles",
+      "subtitle": "Six chairs, gentle rules, the first warm hour",
+      "ribbon": "gold",
+      "sittings": [
+        {
+          "id": "candles-1",
+          "title": "Tangerine Hour",
+          "seatCount": 6,
+          "arrival": [
+            "g02",
+            "g06",
+            "g09",
+            "g08",
+            "g10",
+            "g12"
+          ],
+          "rules": [
+            {
+              "id": "candles-1-r1",
+              "kind": "edge",
+              "first": "g12"
+            }
+          ]
+        },
+        {
+          "id": "candles-2",
+          "title": "Two by the Window",
+          "seatCount": 6,
+          "arrival": [
+            "g09",
+            "g01",
+            "g03",
+            "g10",
+            "g02",
+            "g04"
+          ],
+          "rules": [
+            {
+              "id": "candles-2-r1",
+              "kind": "edge",
+              "first": "g02"
+            }
+          ]
+        },
+        {
+          "id": "candles-3",
+          "title": "Paper Crowns",
+          "seatCount": 6,
+          "arrival": [
+            "g07",
+            "g06",
+            "g05",
+            "g11",
+            "g02",
+            "g10"
+          ],
+          "rules": [
+            {
+              "id": "candles-3-r1",
+              "kind": "beside",
+              "first": "g02",
+              "second": "g10"
+            },
+            {
+              "id": "candles-3-r2",
+              "kind": "beside",
+              "first": "g07",
+              "second": "g06"
+            }
+          ]
+        },
+        {
+          "id": "candles-4",
+          "title": "Cocoa Before Midnight",
+          "seatCount": 6,
+          "arrival": [
+            "g06",
+            "g05",
+            "g08",
+            "g07",
+            "g10",
+            "g02"
+          ],
+          "rules": [
+            {
+              "id": "candles-4-r1",
+              "kind": "apart",
+              "first": "g06",
+              "second": "g02"
+            },
+            {
+              "id": "candles-4-r2",
+              "kind": "apart",
+              "first": "g10",
+              "second": "g02"
+            }
+          ]
+        },
+        {
+          "id": "candles-5",
+          "title": "The Short Toast",
+          "seatCount": 6,
+          "arrival": [
+            "g01",
+            "g09",
+            "g12",
+            "g04",
+            "g03",
+            "g07"
+          ],
+          "rules": [
+            {
+              "id": "candles-5-r1",
+              "kind": "beside",
+              "first": "g07",
+              "second": "g03"
+            },
+            {
+              "id": "candles-5-r2",
+              "kind": "edge",
+              "first": "g09"
+            }
+          ]
+        },
+        {
+          "id": "candles-6",
+          "title": "Glitter on the Cloth",
+          "seatCount": 6,
+          "arrival": [
+            "g05",
+            "g08",
+            "g06",
+            "g04",
+            "g12",
+            "g10"
+          ],
+          "rules": [
+            {
+              "id": "candles-6-r1",
+              "kind": "apart",
+              "first": "g05",
+              "second": "g10"
+            },
+            {
+              "id": "candles-6-r2",
+              "kind": "apart",
+              "first": "g08",
+              "second": "g04"
+            },
+            {
+              "id": "candles-6-r3",
+              "kind": "beside",
+              "first": "g08",
+              "second": "g05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frost",
+      "title": "Frosted Glass",
+      "subtitle": "Cousins arrive cold and opinionated",
+      "ribbon": "frost",
+      "sittings": [
+        {
+          "id": "frost-1",
+          "title": "Cold Hands, Warm Plates",
+          "seatCount": 6,
+          "arrival": [
+            "g08",
+            "g11",
+            "g02",
+            "g03",
+            "g05",
+            "g07"
+          ],
+          "rules": [
+            {
+              "id": "frost-1-r1",
+              "kind": "beside",
+              "first": "g03",
+              "second": "g05"
+            },
+            {
+              "id": "frost-1-r2",
+              "kind": "beside",
+              "first": "g07",
+              "second": "g03"
+            }
+          ]
+        },
+        {
+          "id": "frost-2",
+          "title": "The Late Cousin",
+          "seatCount": 6,
+          "arrival": [
+            "g06",
+            "g04",
+            "g10",
+            "g01",
+            "g02",
+            "g05"
+          ],
+          "rules": [
+            {
+              "id": "frost-2-r1",
+              "kind": "apart",
+              "first": "g10",
+              "second": "g02"
+            },
+            {
+              "id": "frost-2-r2",
+              "kind": "beside",
+              "first": "g06",
+              "second": "g05"
+            },
+            {
+              "id": "frost-2-r3",
+              "kind": "apart",
+              "first": "g01",
+              "second": "g02"
+            }
+          ]
+        },
+        {
+          "id": "frost-3",
+          "title": "Spruce and Silver",
+          "seatCount": 6,
+          "arrival": [
+            "g05",
+            "g06",
+            "g07",
+            "g10",
+            "g02",
+            "g09"
+          ],
+          "rules": [
+            {
+              "id": "frost-3-r1",
+              "kind": "beside",
+              "first": "g09",
+              "second": "g07"
+            },
+            {
+              "id": "frost-3-r2",
+              "kind": "beside",
+              "first": "g02",
+              "second": "g06"
+            },
+            {
+              "id": "frost-3-r3",
+              "kind": "edge",
+              "first": "g07"
+            }
+          ]
+        },
+        {
+          "id": "frost-4",
+          "title": "Pudding Quarrel",
+          "seatCount": 8,
+          "arrival": [
+            "g07",
+            "g03",
+            "g04",
+            "g09",
+            "g02",
+            "g05",
+            "g11",
+            "g08"
+          ],
+          "rules": [
+            {
+              "id": "frost-4-r1",
+              "kind": "beside",
+              "first": "g02",
+              "second": "g11"
+            },
+            {
+              "id": "frost-4-r2",
+              "kind": "apart",
+              "first": "g03",
+              "second": "g09"
+            },
+            {
+              "id": "frost-4-r3",
+              "kind": "apart",
+              "first": "g04",
+              "second": "g02"
+            }
+          ]
+        },
+        {
+          "id": "frost-5",
+          "title": "Sleigh Bell Supper",
+          "seatCount": 8,
+          "arrival": [
+            "g12",
+            "g08",
+            "g04",
+            "g01",
+            "g05",
+            "g02",
+            "g10",
+            "g06"
+          ],
+          "rules": [
+            {
+              "id": "frost-5-r1",
+              "kind": "edge",
+              "first": "g12"
+            },
+            {
+              "id": "frost-5-r2",
+              "kind": "apart",
+              "first": "g08",
+              "second": "g04"
+            },
+            {
+              "id": "frost-5-r3",
+              "kind": "apart",
+              "first": "g06",
+              "second": "g10"
+            },
+            {
+              "id": "frost-5-r4",
+              "kind": "apart",
+              "first": "g08",
+              "second": "g06"
+            }
+          ]
+        },
+        {
+          "id": "frost-6",
+          "title": "Ice in the Punch",
+          "seatCount": 8,
+          "arrival": [
+            "g09",
+            "g05",
+            "g02",
+            "g12",
+            "g07",
+            "g08",
+            "g01",
+            "g10"
+          ],
+          "rules": [
+            {
+              "id": "frost-6-r1",
+              "kind": "beside",
+              "first": "g05",
+              "second": "g08"
+            },
+            {
+              "id": "frost-6-r2",
+              "kind": "apart",
+              "first": "g08",
+              "second": "g12"
+            },
+            {
+              "id": "frost-6-r3",
+              "kind": "apart",
+              "first": "g07",
+              "second": "g01"
+            },
+            {
+              "id": "frost-6-r4",
+              "kind": "beside",
+              "first": "g01",
+              "second": "g09"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ribbon",
+      "title": "Ribbon Hall",
+      "subtitle": "Eight chairs and a few old grudges",
+      "ribbon": "candy",
+      "sittings": [
+        {
+          "id": "ribbon-1",
+          "title": "Midnight Rehearsal",
+          "seatCount": 8,
+          "arrival": [
+            "g10",
+            "g03",
+            "g06",
+            "g05",
+            "g09",
+            "g07",
+            "g12",
+            "g01"
+          ],
+          "rules": [
+            {
+              "id": "ribbon-1-r1",
+              "kind": "beside",
+              "first": "g05",
+              "second": "g06"
+            },
+            {
+              "id": "ribbon-1-r2",
+              "kind": "apart",
+              "first": "g09",
+              "second": "g12"
+            },
+            {
+              "id": "ribbon-1-r3",
+              "kind": "edge",
+              "first": "g09"
+            }
+          ]
+        },
+        {
+          "id": "ribbon-2",
+          "title": "Crackers Pulled",
+          "seatCount": 8,
+          "arrival": [
+            "g10",
+            "g05",
+            "g08",
+            "g09",
+            "g02",
+            "g06",
+            "g01",
+            "g03"
+          ],
+          "rules": [
+            {
+              "id": "ribbon-2-r1",
+              "kind": "beside",
+              "first": "g03",
+              "second": "g10"
+            },
+            {
+              "id": "ribbon-2-r2",
+              "kind": "apart",
+              "first": "g08",
+              "second": "g01"
+            },
+            {
+              "id": "ribbon-2-r3",
+              "kind": "apart",
+              "first": "g09",
+              "second": "g08"
+            }
+          ]
+        },
+        {
+          "id": "ribbon-3",
+          "title": "The Second Helping",
+          "seatCount": 8,
+          "arrival": [
+            "g03",
+            "g04",
+            "g05",
+            "g07",
+            "g08",
+            "g01",
+            "g09",
+            "g11"
+          ],
+          "rules": [
+            {
+              "id": "ribbon-3-r1",
+              "kind": "apart",
+              "first": "g04",
+              "second": "g01"
+            },
+            {
+              "id": "ribbon-3-r2",
+              "kind": "beside",
+              "first": "g08",
+              "second": "g07"
+            },
+            {
+              "id": "ribbon-3-r3",
+              "kind": "apart",
+              "first": "g08",
+              "second": "g03"
+            },
+            {
+              "id": "ribbon-3-r4",
+              "kind": "apart",
+              "first": "g03",
+              "second": "g04"
+            }
+          ]
+        },
+        {
+          "id": "ribbon-4",
+          "title": "Velvet Napkins",
+          "seatCount": 8,
+          "arrival": [
+            "g06",
+            "g07",
+            "g01",
+            "g05",
+            "g10",
+            "g12",
+            "g09",
+            "g03"
+          ],
+          "rules": [
+            {
+              "id": "ribbon-4-r1",
+              "kind": "beside",
+              "first": "g01",
+              "second": "g09"
+            },
+            {
+              "id": "ribbon-4-r2",
+              "kind": "apart",
+              "first": "g03",
+              "second": "g07"
+            },
+            {
+              "id": "ribbon-4-r3",
+              "kind": "apart",
+              "first": "g10",
+              "second": "g12"
+            },
+            {
+              "id": "ribbon-4-r4",
+              "kind": "edge",
+              "first": "g03"
+            }
+          ]
+        },
+        {
+          "id": "ribbon-5",
+          "title": "Old Friends Apart",
+          "seatCount": 8,
+          "arrival": [
+            "g07",
+            "g05",
+            "g06",
+            "g11",
+            "g02",
+            "g08",
+            "g10",
+            "g09"
+          ],
+          "rules": [
+            {
+              "id": "ribbon-5-r1",
+              "kind": "apart",
+              "first": "g10",
+              "second": "g11"
+            },
+            {
+              "id": "ribbon-5-r2",
+              "kind": "beside",
+              "first": "g08",
+              "second": "g11"
+            },
+            {
+              "id": "ribbon-5-r3",
+              "kind": "beside",
+              "first": "g11",
+              "second": "g06"
+            },
+            {
+              "id": "ribbon-5-r4",
+              "kind": "apart",
+              "first": "g10",
+              "second": "g05"
+            }
+          ]
+        },
+        {
+          "id": "ribbon-6",
+          "title": "Snow at the Door",
+          "seatCount": 8,
+          "arrival": [
+            "g08",
+            "g03",
+            "g07",
+            "g04",
+            "g06",
+            "g11",
+            "g09",
+            "g12"
+          ],
+          "rules": [
+            {
+              "id": "ribbon-6-r1",
+              "kind": "beside",
+              "first": "g06",
+              "second": "g08"
+            },
+            {
+              "id": "ribbon-6-r2",
+              "kind": "apart",
+              "first": "g12",
+              "second": "g11"
+            },
+            {
+              "id": "ribbon-6-r3",
+              "kind": "edge",
+              "first": "g03"
+            },
+            {
+              "id": "ribbon-6-r4",
+              "kind": "apart",
+              "first": "g11",
+              "second": "g03"
+            },
+            {
+              "id": "ribbon-6-r5",
+              "kind": "apart",
+              "first": "g06",
+              "second": "g11"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lanterns",
+      "title": "Candy Lanterns",
+      "subtitle": "The long table fills before the lights go up",
+      "ribbon": "grape",
+      "sittings": [
+        {
+          "id": "lanterns-1",
+          "title": "Lantern Row",
+          "seatCount": 8,
+          "arrival": [
+            "g04",
+            "g07",
+            "g08",
+            "g02",
+            "g10",
+            "g11",
+            "g05",
+            "g01"
+          ],
+          "rules": [
+            {
+              "id": "lanterns-1-r1",
+              "kind": "edge",
+              "first": "g04"
+            },
+            {
+              "id": "lanterns-1-r2",
+              "kind": "apart",
+              "first": "g04",
+              "second": "g07"
+            },
+            {
+              "id": "lanterns-1-r3",
+              "kind": "beside",
+              "first": "g07",
+              "second": "g08"
+            },
+            {
+              "id": "lanterns-1-r4",
+              "kind": "beside",
+              "first": "g08",
+              "second": "g04"
+            }
+          ]
+        },
+        {
+          "id": "lanterns-2",
+          "title": "Sugar Truce",
+          "seatCount": 8,
+          "arrival": [
+            "g07",
+            "g08",
+            "g03",
+            "g11",
+            "g12",
+            "g09",
+            "g10",
+            "g04"
+          ],
+          "rules": [
+            {
+              "id": "lanterns-2-r1",
+              "kind": "beside",
+              "first": "g12",
+              "second": "g11"
+            },
+            {
+              "id": "lanterns-2-r2",
+              "kind": "edge",
+              "first": "g10"
+            },
+            {
+              "id": "lanterns-2-r3",
+              "kind": "apart",
+              "first": "g03",
+              "second": "g09"
+            },
+            {
+              "id": "lanterns-2-r4",
+              "kind": "beside",
+              "first": "g07",
+              "second": "g10"
+            },
+            {
+              "id": "lanterns-2-r5",
+              "kind": "apart",
+              "first": "g07",
+              "second": "g11"
+            }
+          ]
+        },
+        {
+          "id": "lanterns-3",
+          "title": "The Long Table",
+          "seatCount": 8,
+          "arrival": [
+            "g12",
+            "g01",
+            "g07",
+            "g03",
+            "g08",
+            "g10",
+            "g09",
+            "g11"
+          ],
+          "rules": [
+            {
+              "id": "lanterns-3-r1",
+              "kind": "apart",
+              "first": "g10",
+              "second": "g01"
+            },
+            {
+              "id": "lanterns-3-r2",
+              "kind": "beside",
+              "first": "g09",
+              "second": "g08"
+            },
+            {
+              "id": "lanterns-3-r3",
+              "kind": "apart",
+              "first": "g08",
+              "second": "g07"
+            },
+            {
+              "id": "lanterns-3-r4",
+              "kind": "edge",
+              "first": "g08"
+            },
+            {
+              "id": "lanterns-3-r5",
+              "kind": "beside",
+              "first": "g03",
+              "second": "g09"
+            }
+          ]
+        },
+        {
+          "id": "lanterns-4",
+          "title": "Gift Swap",
+          "seatCount": 8,
+          "arrival": [
+            "g04",
+            "g09",
+            "g06",
+            "g10",
+            "g12",
+            "g07",
+            "g01",
+            "g11"
+          ],
+          "rules": [
+            {
+              "id": "lanterns-4-r1",
+              "kind": "beside",
+              "first": "g12",
+              "second": "g09"
+            },
+            {
+              "id": "lanterns-4-r2",
+              "kind": "beside",
+              "first": "g07",
+              "second": "g06"
+            },
+            {
+              "id": "lanterns-4-r3",
+              "kind": "apart",
+              "first": "g01",
+              "second": "g09"
+            },
+            {
+              "id": "lanterns-4-r4",
+              "kind": "apart",
+              "first": "g11",
+              "second": "g07"
+            },
+            {
+              "id": "lanterns-4-r5",
+              "kind": "beside",
+              "first": "g04",
+              "second": "g06"
+            }
+          ]
+        },
+        {
+          "id": "lanterns-5",
+          "title": "Twin Toasts",
+          "seatCount": 10,
+          "arrival": [
+            "g10",
+            "g08",
+            "g01",
+            "g05",
+            "g09",
+            "g11",
+            "g03",
+            "g07",
+            "g04",
+            "g06"
+          ],
+          "rules": [
+            {
+              "id": "lanterns-5-r1",
+              "kind": "beside",
+              "first": "g07",
+              "second": "g10"
+            },
+            {
+              "id": "lanterns-5-r2",
+              "kind": "apart",
+              "first": "g11",
+              "second": "g07"
+            },
+            {
+              "id": "lanterns-5-r3",
+              "kind": "beside",
+              "first": "g03",
+              "second": "g05"
+            },
+            {
+              "id": "lanterns-5-r4",
+              "kind": "apart",
+              "first": "g03",
+              "second": "g08"
+            },
+            {
+              "id": "lanterns-5-r5",
+              "kind": "apart",
+              "first": "g01",
+              "second": "g07"
+            },
+            {
+              "id": "lanterns-5-r6",
+              "kind": "apart",
+              "first": "g01",
+              "second": "g04"
+            }
+          ]
+        },
+        {
+          "id": "lanterns-6",
+          "title": "Chandelier Hum",
+          "seatCount": 10,
+          "arrival": [
+            "g02",
+            "g11",
+            "g03",
+            "g08",
+            "g05",
+            "g09",
+            "g01",
+            "g04",
+            "g06",
+            "g12"
+          ],
+          "rules": [
+            {
+              "id": "lanterns-6-r1",
+              "kind": "apart",
+              "first": "g08",
+              "second": "g05"
+            },
+            {
+              "id": "lanterns-6-r2",
+              "kind": "apart",
+              "first": "g12",
+              "second": "g06"
+            },
+            {
+              "id": "lanterns-6-r3",
+              "kind": "beside",
+              "first": "g11",
+              "second": "g12"
+            },
+            {
+              "id": "lanterns-6-r4",
+              "kind": "edge",
+              "first": "g08"
+            },
+            {
+              "id": "lanterns-6-r5",
+              "kind": "apart",
+              "first": "g09",
+              "second": "g11"
+            },
+            {
+              "id": "lanterns-6-r6",
+              "kind": "apart",
+              "first": "g08",
+              "second": "g09"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chimes",
+      "title": "Twelve Chimes",
+      "subtitle": "Ten chairs, no spare seat before midnight",
+      "ribbon": "spruce",
+      "sittings": [
+        {
+          "id": "chimes-1",
+          "title": "First Chime",
+          "seatCount": 10,
+          "arrival": [
+            "g06",
+            "g03",
+            "g04",
+            "g08",
+            "g09",
+            "g11",
+            "g02",
+            "g12",
+            "g05",
+            "g07"
+          ],
+          "rules": [
+            {
+              "id": "chimes-1-r1",
+              "kind": "beside",
+              "first": "g06",
+              "second": "g09"
+            },
+            {
+              "id": "chimes-1-r2",
+              "kind": "edge",
+              "first": "g04"
+            },
+            {
+              "id": "chimes-1-r3",
+              "kind": "apart",
+              "first": "g05",
+              "second": "g09"
+            },
+            {
+              "id": "chimes-1-r4",
+              "kind": "apart",
+              "first": "g09",
+              "second": "g12"
+            },
+            {
+              "id": "chimes-1-r5",
+              "kind": "apart",
+              "first": "g04",
+              "second": "g09"
+            }
+          ]
+        },
+        {
+          "id": "chimes-2",
+          "title": "Countdown Seats",
+          "seatCount": 10,
+          "arrival": [
+            "g02",
+            "g08",
+            "g06",
+            "g12",
+            "g04",
+            "g10",
+            "g03",
+            "g05",
+            "g09",
+            "g01"
+          ],
+          "rules": [
+            {
+              "id": "chimes-2-r1",
+              "kind": "beside",
+              "first": "g01",
+              "second": "g12"
+            },
+            {
+              "id": "chimes-2-r2",
+              "kind": "beside",
+              "first": "g12",
+              "second": "g05"
+            },
+            {
+              "id": "chimes-2-r3",
+              "kind": "edge",
+              "first": "g02"
+            },
+            {
+              "id": "chimes-2-r4",
+              "kind": "apart",
+              "first": "g05",
+              "second": "g06"
+            },
+            {
+              "id": "chimes-2-r5",
+              "kind": "apart",
+              "first": "g02",
+              "second": "g12"
+            }
+          ]
+        },
+        {
+          "id": "chimes-3",
+          "title": "Fireworks Window",
+          "seatCount": 10,
+          "arrival": [
+            "g04",
+            "g11",
+            "g03",
+            "g10",
+            "g06",
+            "g01",
+            "g12",
+            "g02",
+            "g07",
+            "g05"
+          ],
+          "rules": [
+            {
+              "id": "chimes-3-r1",
+              "kind": "apart",
+              "first": "g10",
+              "second": "g01"
+            },
+            {
+              "id": "chimes-3-r2",
+              "kind": "beside",
+              "first": "g05",
+              "second": "g12"
+            },
+            {
+              "id": "chimes-3-r3",
+              "kind": "apart",
+              "first": "g02",
+              "second": "g07"
+            },
+            {
+              "id": "chimes-3-r4",
+              "kind": "beside",
+              "first": "g01",
+              "second": "g04"
+            },
+            {
+              "id": "chimes-3-r5",
+              "kind": "apart",
+              "first": "g03",
+              "second": "g04"
+            },
+            {
+              "id": "chimes-3-r6",
+              "kind": "apart",
+              "first": "g12",
+              "second": "g11"
+            }
+          ]
+        },
+        {
+          "id": "chimes-4",
+          "title": "The Last Carol",
+          "seatCount": 10,
+          "arrival": [
+            "g03",
+            "g05",
+            "g07",
+            "g02",
+            "g01",
+            "g11",
+            "g06",
+            "g09",
+            "g04",
+            "g12"
+          ],
+          "rules": [
+            {
+              "id": "chimes-4-r1",
+              "kind": "beside",
+              "first": "g12",
+              "second": "g07"
+            },
+            {
+              "id": "chimes-4-r2",
+              "kind": "beside",
+              "first": "g03",
+              "second": "g01"
+            },
+            {
+              "id": "chimes-4-r3",
+              "kind": "apart",
+              "first": "g03",
+              "second": "g04"
+            },
+            {
+              "id": "chimes-4-r4",
+              "kind": "beside",
+              "first": "g11",
+              "second": "g06"
+            },
+            {
+              "id": "chimes-4-r5",
+              "kind": "edge",
+              "first": "g06"
+            },
+            {
+              "id": "chimes-4-r6",
+              "kind": "apart",
+              "first": "g05",
+              "second": "g12"
+            }
+          ]
+        },
+        {
+          "id": "chimes-5",
+          "title": "Eleven and a Half",
+          "seatCount": 10,
+          "arrival": [
+            "g06",
+            "g04",
+            "g11",
+            "g08",
+            "g12",
+            "g05",
+            "g02",
+            "g09",
+            "g03",
+            "g07"
+          ],
+          "rules": [
+            {
+              "id": "chimes-5-r1",
+              "kind": "apart",
+              "first": "g04",
+              "second": "g05"
+            },
+            {
+              "id": "chimes-5-r2",
+              "kind": "edge",
+              "first": "g02"
+            },
+            {
+              "id": "chimes-5-r3",
+              "kind": "apart",
+              "first": "g03",
+              "second": "g05"
+            },
+            {
+              "id": "chimes-5-r4",
+              "kind": "beside",
+              "first": "g12",
+              "second": "g11"
+            },
+            {
+              "id": "chimes-5-r5",
+              "kind": "apart",
+              "first": "g08",
+              "second": "g09"
+            },
+            {
+              "id": "chimes-5-r6",
+              "kind": "apart",
+              "first": "g12",
+              "second": "g02"
+            },
+            {
+              "id": "chimes-5-r7",
+              "kind": "beside",
+              "first": "g11",
+              "second": "g04"
+            }
+          ]
+        },
+        {
+          "id": "chimes-6",
+          "title": "Midnight Exactly",
+          "seatCount": 10,
+          "arrival": [
+            "g11",
+            "g07",
+            "g04",
+            "g12",
+            "g08",
+            "g01",
+            "g03",
+            "g10",
+            "g05",
+            "g02"
+          ],
+          "rules": [
+            {
+              "id": "chimes-6-r1",
+              "kind": "apart",
+              "first": "g04",
+              "second": "g11"
+            },
+            {
+              "id": "chimes-6-r2",
+              "kind": "apart",
+              "first": "g05",
+              "second": "g12"
+            },
+            {
+              "id": "chimes-6-r3",
+              "kind": "edge",
+              "first": "g08"
+            },
+            {
+              "id": "chimes-6-r4",
+              "kind": "beside",
+              "first": "g08",
+              "second": "g11"
+            },
+            {
+              "id": "chimes-6-r5",
+              "kind": "apart",
+              "first": "g08",
+              "second": "g04"
+            },
+            {
+              "id": "chimes-6-r6",
+              "kind": "apart",
+              "first": "g04",
+              "second": "g10"
+            },
+            {
+              "id": "chimes-6-r7",
+              "kind": "beside",
+              "first": "g10",
+              "second": "g07"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
