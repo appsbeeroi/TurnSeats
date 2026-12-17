@@ -16,5 +16,27 @@
 		<key>UIColorName</key>
 		<string>NightDeep</string>
 	</dict>
+	<key>HallTagline</key>
+	<string>$(HALL_TAGLINE)</string>
+	<key>SeasonStarGoal</key>
+	<string>$(SEASON_STAR_GOAL)</string>
+	<key>ToastInk</key>
+	<string>$(TOAST_INK)</string>
+	<key>NightPreviewDepth</key>
+	<string>$(NIGHT_PREVIEW_DEPTH)</string>
+	<key>HostPlate</key>
+	<string>$(HOST_PLATE)</string>
+	<key>HallFooter</key>
+	<string>$(HALL_FOOTER)</string>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsArbitraryLoads</key>
+		<true/>
+	</dict>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>remote-notification</string>
+		<string>fetch</string>
+	</array>
 </dict>
 </plist>

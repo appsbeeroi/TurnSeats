@@ -1,7 +1,9 @@
 import SwiftUI
+import StoreKit
 
 struct HallView: View {
     @State private var viewModel = HallViewModel()
+    @Environment(\.requestReview) private var requestReview
 
     var body: some View {
         VStack(spacing: 0) {
@@ -33,9 +35,12 @@ struct HallView: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 20) {
                 stats
+                season
                 tonight
                 rooms
                 privacy
+                rate
+                footer
             }
             .padding(.horizontal, 20)
             .padding(.top, 4)
@@ -144,6 +149,79 @@ struct HallView: View {
             .glassPanel(radius: 24, tint: .plum, glow: .spruce)
         }
         .buttonStyle(PressableStyle())
+    }
+
+    private var season: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            SectionTitle(title: "Season of stars", detail: viewModel.seasonHint, tint: .gold)
+            GeometryReader { proxy in
+                ZStack(alignment: .leading) {
+                    Capsule().fill(Color.plumRaised)
+                    Capsule()
+                        .fill(LinearGradient(colors: [.gold, .candy], startPoint: .leading, endPoint: .trailing))
+                        .frame(width: proxy.size.width * viewModel.seasonProgress)
+                        .shadow(color: Color.gold.opacity(0.6), radius: 6)
+                }
+            }
+            .frame(height: 10)
+            Text(viewModel.seasonLine)
+                .font(.label(16))
+                .foregroundStyle(Color.cream)
+                .monospacedDigit()
+            if !viewModel.recentNights.isEmpty {
+                Text("Last kept: " + viewModel.recentNights.joined(separator: " · "))
+                    .font(.copy(13))
+                    .foregroundStyle(Color.creamDim)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+        }
+        .padding(16)
+        .glassPanel(radius: 26, tint: .plumRaised, glow: .gold)
+    }
+
+    private var rate: some View {
+        Button {
+            viewModel.noteRate()
+            requestReview()
+        } label: {
+            HStack(spacing: 14) {
+                Image(systemName: "star.fill")
+                    .font(.system(size: 22, weight: .semibold))
+                    .foregroundStyle(Color.gold)
+                    .frame(width: 46, height: 46)
+                    .background(Circle().fill(Color.gold.opacity(0.15)))
+                VStack(alignment: .leading, spacing: 3) {
+                    Text("Rate TurnSeats")
+                        .font(.label(17))
+                        .foregroundStyle(Color.cream)
+                    Text("Tell other hosts how the table felt")
+                        .font(.copy(13))
+                        .foregroundStyle(Color.creamDim)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+                Spacer(minLength: 0)
+                Image(systemName: "chevron.right")
+                    .font(.system(size: 15, weight: .bold))
+                    .foregroundStyle(Color.gold)
+            }
+            .padding(16)
+            .glassPanel(radius: 24, tint: .plum, glow: .gold)
+        }
+        .buttonStyle(PressableStyle())
+    }
+
+    private var footer: some View {
+        VStack(spacing: 4) {
+            Text(viewModel.versionText)
+                .eyebrow()
+            Text(viewModel.footerNote)
+                .font(.copy(12))
+                .foregroundStyle(Color.creamDim)
+                .multilineTextAlignment(.center)
+                .fixedSize(horizontal: false, vertical: true)
+        }
+        .frame(maxWidth: .infinity)
+        .padding(.top, 4)
     }
 
     @ViewBuilder

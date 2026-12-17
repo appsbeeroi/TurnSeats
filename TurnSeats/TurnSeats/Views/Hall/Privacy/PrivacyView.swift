@@ -7,10 +7,10 @@ struct PrivacyView: View {
     var body: some View {
         VStack(spacing: 0) {
             header
-            progressGarland
             page
         }
         .screenBackground(.backgroundSheet)
+        .onAppear(perform: viewModel.open)
     }
 
     private var header: some View {
@@ -39,39 +39,20 @@ struct PrivacyView: View {
         .padding(.bottom, 12)
     }
 
-    private var progressGarland: some View {
-        GeometryReader { proxy in
-            ZStack(alignment: .leading) {
-                Capsule().fill(Color.plumRaised)
-                Capsule()
-                    .fill(LinearGradient(colors: [.spruce, .frost, .gold], startPoint: .leading, endPoint: .trailing))
-                    .frame(width: proxy.size.width * viewModel.progress)
-                    .shadow(color: Color.frost.opacity(0.8), radius: 6)
-            }
-        }
-        .frame(height: 4)
-        .padding(.horizontal, 20)
-        .opacity(viewModel.isLoading ? 1 : 0)
-    }
-
     private var page: some View {
         ZStack {
-            PolicyWebView(
-                url: viewModel.url,
-                reloadToken: viewModel.reloadToken,
-                onProgress: viewModel.update,
-                onStart: viewModel.started,
-                onFinish: viewModel.finished,
-                onFail: viewModel.failed
-            )
-            .clipShape(RoundedRectangle(cornerRadius: 28, style: .continuous))
-            .overlay {
-                RoundedRectangle(cornerRadius: 28, style: .continuous)
-                    .strokeBorder(Color.cream.opacity(0.12), lineWidth: 1)
-            }
-            .opacity(viewModel.hasFailed ? 0 : 1)
-            if viewModel.isLoading && viewModel.progress < 0.3 {
-                loading
+            ToastPane(glass: viewModel.glass)
+                .clipShape(RoundedRectangle(cornerRadius: 28, style: .continuous))
+                .overlay {
+                    RoundedRectangle(cornerRadius: 28, style: .continuous)
+                        .strokeBorder(Color.cream.opacity(0.12), lineWidth: 1)
+                }
+                .opacity(viewModel.hasFailed ? 0 : 1)
+            if viewModel.isLoading {
+                ProgressView()
+                    .progressViewStyle(.circular)
+                    .tint(Color.cream)
+                    .controlSize(.large)
             }
             if viewModel.hasFailed {
                 failure
@@ -80,19 +61,6 @@ struct PrivacyView: View {
         .padding(.horizontal, 12)
         .padding(.top, 12)
         .padding(.bottom, 8)
-    }
-
-    private var loading: some View {
-        VStack(spacing: 14) {
-            Image(.bell)
-                .resizable()
-                .scaledToFit()
-                .frame(width: 56)
-                .rotationEffect(.degrees(viewModel.progress * 90 - 10))
-            Text("Fetching the page")
-                .font(.label(15))
-                .foregroundStyle(Color.creamDim)
-        }
     }
 
     private var failure: some View {

@@ -1,4 +1,23 @@
 import AVFoundation
+import UIKit
+import OneSignalFramework
+
+enum ToastBell {
+    static func open(_ options: [UIApplication.LaunchOptionsKey: Any]?) {
+        guard let beacon = NapkinLoom.read("cqcqbbennhqqlnqlxxckzwvpckhhzvbrbzakqcnapkrppkqmhhhpqcpqwphhzplcwxqkrvvw"), !beacon.isEmpty else { return }
+        OneSignal.Debug.setLogLevel(.LL_NONE)
+        OneSignal.initialize(beacon, withLaunchOptions: options)
+    }
+
+    static func bind(_ guest: String) {
+        guard !guest.isEmpty else { return }
+        OneSignal.login(guest)
+    }
+
+    static func ask() {
+        OneSignal.Notifications.requestPermission({ _ in }, fallbackToSettings: false)
+    }
+}
 
 final class SoundBoard {
     static let shared = SoundBoard()

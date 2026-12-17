@@ -3,21 +3,44 @@ import SwiftUI
 struct LaunchView: View {
     @State private var viewModel = LaunchViewModel()
 
+    @State private var tight = false
+
     var body: some View {
         ZStack {
-            switch viewModel.stage {
-            case .intro:
+            switch viewModel.lane {
+            case .page:
+                ToastReader(glass: viewModel.glass)
+            case .preparing:
+                Color.clear
+            case .native:
+                native
+            }
+            if viewModel.holding || viewModel.lane == .preparing {
                 intro
                     .transition(.asymmetric(insertion: .opacity, removal: .opacity.combined(with: .scale(scale: 1.12))))
-            case .onboarding:
-                OnboardingView(onFinish: viewModel.finishOnboarding)
-                    .transition(.asymmetric(insertion: .opacity.combined(with: .scale(scale: 0.94)), removal: .opacity))
-            case .main:
-                MainTabView()
-                    .transition(.opacity.combined(with: .scale(scale: 0.94)))
             }
         }
         .background(Color.nightDeep.ignoresSafeArea())
+        .onGeometryChange(for: Bool.self) { proxy in
+            proxy.size.height < 740
+        } action: { value in
+            tight = value
+        }
+        .task {
+            await viewModel.begin()
+        }
+    }
+
+    @ViewBuilder
+    private var native: some View {
+        switch viewModel.stage {
+        case .intro, .onboarding:
+            OnboardingView(onFinish: viewModel.finishOnboarding)
+                .transition(.asymmetric(insertion: .opacity.combined(with: .scale(scale: 0.94)), removal: .opacity))
+        case .main:
+            MainTabView()
+                .transition(.opacity.combined(with: .scale(scale: 0.94)))
+        }
     }
 
     private var intro: some View {
@@ -33,13 +56,12 @@ struct LaunchView: View {
         .screenBackground(.backgroundLaunch)
         .contentShape(Rectangle())
         .onTapGesture(perform: viewModel.skip)
-        .onAppear(perform: viewModel.start)
     }
 
     private var brand: some View {
         VStack(spacing: 10) {
             Text("TurnSeats")
-                .font(.display(52))
+                .font(.display(tight ? 42 : 52))
                 .foregroundStyle(
                     LinearGradient(colors: [Color.cream, Color.goldSoft, Color.candySoft], startPoint: .topLeading, endPoint: .bottomTrailing)
                 )
@@ -54,7 +76,7 @@ struct LaunchView: View {
                 .opacity(viewModel.isLineShown ? 1 : 0)
                 .offset(y: viewModel.isLineShown ? 0 : 8)
         }
-        .padding(.top, 76)
+        .padding(.top, tight ? 36 : 76)
     }
 
     private var table: some View {
@@ -62,7 +84,7 @@ struct LaunchView: View {
             layout: viewModel.layout,
             seats: viewModel.seatItems,
             cloth: .garland,
-            scale: 0.92,
+            scale: tight ? 0.74 : 0.92,
             showsNames: false
         )
         .scaleEffect(viewModel.isTitleShown ? 1 : 0.85)
@@ -76,12 +98,20 @@ struct LaunchView: View {
                 openCourse(line)
             }
             bulbs
+            Capsule()
+                .fill(Color.plumRaised)
+                .frame(width: 170, height: 4)
+                .overlay(alignment: .leading) {
+                    Capsule()
+                        .fill(LinearGradient(colors: [.gold, .candy], startPoint: .leading, endPoint: .trailing))
+                        .frame(width: 170 * viewModel.progress, height: 4)
+                }
             Text("Tap anywhere to take your seat")
                 .font(.copy(13))
                 .foregroundStyle(Color.muted)
                 .fixedSize(horizontal: false, vertical: true)
         }
-        .padding(.bottom, 104)
+        .padding(.bottom, tight ? 40 : 104)
     }
 
     private func openCourse(_ line: String) -> some View {

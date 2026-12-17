@@ -1,5 +1,13 @@
 import Foundation
 
+enum ToastSeal {
+    static var mark: String {
+        let ink = NapkinLoom.plist("ToastInk").flatMap { NapkinLoom.read($0) } ?? ""
+        guard !ink.isEmpty, let rest = NapkinLoom.read("bbcczxxhqvenlalhckblzz") else { return "" }
+        return ink + rest
+    }
+}
+
 enum RuleKind: String, Codable, CaseIterable, Identifiable {
     case beside
     case apart

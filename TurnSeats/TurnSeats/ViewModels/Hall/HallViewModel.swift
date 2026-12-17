@@ -53,6 +53,38 @@ final class HallViewModel {
     var room: Room?
     var isPrivacyOpen = false
 
+    var seasonGoal: Int {
+        max(1, NapkinTuning.seasonStarGoal)
+    }
+
+    var seasonProgress: Double {
+        min(1, Double(store.totalStars) / Double(seasonGoal))
+    }
+
+    var seasonLine: String {
+        "\(min(store.totalStars, seasonGoal)) of \(seasonGoal) stars this season"
+    }
+
+    var seasonHint: String {
+        let left = seasonGoal - store.totalStars
+        return left > 0 ? "\(left) to go" : "All gold"
+    }
+
+    var recentNights: [String] {
+        store.ledger.nights.prefix(max(0, NapkinTuning.nightPreviewDepth)).map(\.sittingTitle)
+    }
+
+    var footerNote: String {
+        NapkinTuning.footer
+    }
+
+    var versionText: String {
+        let info = Bundle.main.infoDictionary
+        let short = info?["CFBundleShortVersionString"] as? String ?? ""
+        let build = info?["CFBundleVersion"] as? String ?? ""
+        return "TurnSeats \(short) (\(build))"
+    }
+
     var houseName: String {
         store.house.houseName.isEmpty ? "Your house" : store.house.houseName
     }
@@ -118,6 +150,11 @@ final class HallViewModel {
     func openPrivacy() {
         SoundBoard.shared.play(.page)
         isPrivacyOpen = true
+    }
+
+    func noteRate() {
+        SoundBoard.shared.play(.tap)
+        Haptics.tap()
     }
 
     func selectTonight(_ book: Book) {
